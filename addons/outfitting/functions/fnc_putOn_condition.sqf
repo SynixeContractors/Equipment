@@ -6,11 +6,14 @@ _args params ["_selection", "_weapon"];
 if !(call FUNC(canInteract)) exitWith { false };
 
 if !(switch (_selection) do {
-    case "ACE_Torso": {
-        vest _target == ""
+    case "Face": {
+        true
     };
     case "ACE_Head": {
         headgear _target == ""
+    };
+    case "ACE_Torso": {
+        vest _target == ""
     };
 }) exitWith { false };
 

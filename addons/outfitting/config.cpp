@@ -17,4 +17,5 @@ class CfgPatches {
 
 #include "CfgEventHandlers.hpp"
 #include "CfgOutfitting.hpp"
+#include "CfgGlasses.hpp"
 #include "CfgWeapons.hpp"

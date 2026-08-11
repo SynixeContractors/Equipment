@@ -12,7 +12,7 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={5253.4775,158.70552,5818.7231};
+		pos[]={5250.917,158.70552,5818.9697};
 		dir[]={-0.53846055,-0.65514922,0.52994317};
 		up[]={-0.46693876,0.75549948,0.45955271};
 		aside[]={0.70144737,0,0.71272123};
@@ -23,16 +23,14 @@ sourceName="outfitting";
 addons[]=
 {
 	"A3_Characters_F",
-	"A3_Characters_F_Heads",
-	"ace_goggles",
-	"synixe_equipment_outfitting",
-	"A3_Characters_F_Exp_Civil"
+	"A3_Characters_F_Exp_Civil",
+	"A3_Aegis_Characters_F_Aegis"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=4;
+		items=3;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -42,29 +40,22 @@ class AddonsMetaData
 		};
 		class Item1
 		{
-			className="ace_goggles";
-			name="ACE3 - Goggles";
-			author="ACE-Team";
-			url="https://ace3.acemod.org/";
-		};
-		class Item2
-		{
-			className="synixe_equipment_outfitting";
-			name="outfitting";
-			author="Synixe Contractors";
-		};
-		class Item3
-		{
 			className="A3_Characters_F_Exp";
 			name="Arma 3 Apex - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
+		class Item2
+		{
+			className="A3_Aegis_Characters_F_Aegis";
+			name="Arma 3 Aegis - Characters and Clothing";
+			author="Avery Kaiserin";
+			url="https://steamcommunity.com/sharedfiles/filedetails/?id=949252631";
+		};
 	};
 };
 dlcs[]=
 {
-	"Orange",
 	"Expansion"
 };
 randomSeed=742855;
@@ -131,8 +122,6 @@ class Mission
 								typeName="B_Carryall_blk";
 								isBackpack=1;
 							};
-							goggles="G_Tactical_Clear";
-							headgear="synixe_helmet";
 						};
 					};
 					id=1;

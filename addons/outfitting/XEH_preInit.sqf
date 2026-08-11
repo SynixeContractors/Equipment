@@ -4,9 +4,11 @@ ADDON = false;
 
 {
     private _selection = configName _x;
+    private _ace_selection = [_selection, "ACE_Head"] select (_selection == "Face");
+    private _rootConfig = configFile >> (["CfgWeapons", "CfgGoggles"] select (_selection == "Face"));
     {
         private _weapon = configName _x;
-        private _config = configFile >> "CfgWeapons" >> _weapon;
+        private _config = _rootConfig >> _weapon;
         private _icon = getText (_config >> "picture");
         private _display = getText (_config >> "displayName");
         private _action = [
@@ -18,7 +20,7 @@ ADDON = false;
             {},
             [_selection, _weapon]
         ] call ace_interact_menu_fnc_createAction;
-        ["CAManBase", 0, [_selection], _action, true] call ace_interact_menu_fnc_addActionToClass;
+        ["CAManBase", 0, [_ace_selection], _action, true] call ace_interact_menu_fnc_addActionToClass;
 
         private _action = [
             format [QGVAR(takeOff_%1_%2), _selection, _weapon],
@@ -29,7 +31,7 @@ ADDON = false;
             {},
             [_selection, _weapon]
         ] call ace_interact_menu_fnc_createAction;
-        ["CAManBase", 0, [_selection], _action, true] call ace_interact_menu_fnc_addActionToClass;
+        ["CAManBase", 0, [_ace_selection], _action, true] call ace_interact_menu_fnc_addActionToClass;
     } forEach (configProperties [_x, "true", true]);
 } forEach ("true" configClasses (configFile >> "CfgOutfitting"));
 

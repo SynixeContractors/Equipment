@@ -16,11 +16,10 @@ if !([ace_player] call FUNC(hasAxe)) exitWith {};
     params ["_args", "_pfID"];
     _args params ["_setPosition", "_addedHelpers", "_treesHelped", "_helperQueue"];
 
-    if (!ace_interact_menu_keydown) then {
+    if !(ace_interact_menu_keydown) then {
         {deleteVehicle _x; nil} count _addedHelpers;
         [_pfID] call CBA_fnc_removePerFrameHandler;
     } else {
-
         // Prevent Rare Error when ending mission with interact key down:
         if (isNull ace_player) exitWith {};
 

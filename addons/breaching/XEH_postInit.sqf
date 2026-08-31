@@ -5,7 +5,7 @@
 // Exit on Server and Headless Client
 if (!hasInterface) exitWith {};
 
-[QGVAR(BreachingCharge_Place), "init", {
+[QITEM(BreachingCharge_Place), "init", {
     // Execute in next frame for explosive to be created
     [{
         _this call FUNC(setupBreach);
@@ -23,7 +23,7 @@ if (!hasInterface) exitWith {};
     deleteVehicle _wire;
 }] call CBA_fnc_addClassEventHandler;
 
-[QGVAR(BreachingCharge_Place), "Deleted", {
+[QITEM(BreachingCharge_Place), "Deleted", {
     // Wait a frame for possible ammo to be created (arming the explosive)
     [{
         _this call FUNC(handleBreachDeleted);

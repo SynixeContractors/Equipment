@@ -20,7 +20,7 @@ params ["_charge"];
 if (!local _charge) exitWith {};
 TRACE_1("charge deleted",_charge);
 
-private _nearAmmo = _charge nearObjects [QGVAR(BreachingCharge_Ammo), 0.5];
+private _nearAmmo = _charge nearObjects [QITEM(BreachingCharge_Ammo), 0.5];
 if (_nearAmmo isEqualTo []) then {
     // Delete wire
     private _wire = _charge getVariable [QGVAR(wire), objNull];

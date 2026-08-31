@@ -16,7 +16,7 @@ if (count GVAR(sourcesToProcess) == 0) then {
             {
                 if (_x < count _controllers) then {
                     private _controller = _controllers select _x;
-                    if (!isNull _controller && { _controller != ace_player }) then {
+                    if (!isNull _controller && _controller != ace_player ) then {
                         private _controllerSources = GVAR(sources) getOrDefaultCall [netId _controller, { createHashMap }, true];
                         _controllerSources set ["arc_uav_command", ["UAV_COMMAND", _freq, _power, -1, -1]];
                     };

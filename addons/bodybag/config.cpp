@@ -35,5 +35,5 @@ class CfgPatches {
 
 class RscBodybag {
     idd = 99033;
-    onLoad = QUOTE(_this call FUNC(initBodybag));
+    onLoad = QUOTE(call FUNC(initBodybag));
 };

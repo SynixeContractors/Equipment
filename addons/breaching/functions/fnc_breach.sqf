@@ -18,6 +18,8 @@
 
 params ["_wire", "_obstacle"];
 
+systemChat format ["Breaching %1", typeOf _obstacle];
+
 // Editor wall
 if (_obstacle isKindOf "Wall" || {_obstacle isKindOf "Fence"}) exitWith {
     LOG("wall/fence");

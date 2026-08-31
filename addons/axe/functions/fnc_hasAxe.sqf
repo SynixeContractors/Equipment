@@ -7,4 +7,4 @@ _uniqueItems append weapons _unit;
 _uniqueItems pushBack vest _unit;
 _uniqueItems pushBack backpack _unit;
 
-(uiNamespace getVariable [QGVAR(classes), []]) findAny _uniqueItems != -1
+keys (uiNamespace getVariable [QGVAR(classes), []]) findAny _uniqueItems != -1

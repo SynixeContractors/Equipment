@@ -28,7 +28,7 @@ if !([ace_player] call FUNC(hasAxe)) exitWith {};
 
             private _fncStatement = {
                 params ["", "_player", "_attachedTree"];
-                [_player, _attachedTree] call FUNC(cutDownTree);
+                [_player, _attachedTree, [_player] call FUNC(getBestAxe)] call FUNC(cutDownTree);
             };
 
             private _fncCondition = {
